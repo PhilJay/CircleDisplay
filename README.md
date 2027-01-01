@@ -84,6 +84,11 @@ default 1f. It is recommended to make this value not higher than 1/5 of the maxi
     cd.showValue(75f, 100f, true);
 ``` 
 
+More from the author
+=======
+
+[Sightline, a macOS app for taking screenshots and recording the screen](https://sightlinemac.com/).
+
 License
 =======
 Copyright 2014 Philipp Jahoda
